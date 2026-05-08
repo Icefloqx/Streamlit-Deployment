@@ -1,0 +1,19 @@
+# Environment variables
+.env
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# VSCode settings
+.vscode/
+
+# Mac/Windows junk
+.DS_Store
+Thumbs.db
